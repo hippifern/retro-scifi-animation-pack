@@ -1,0 +1,81 @@
+body {
+  background-color: black;
+}
+
+button {
+  padding: 0;
+  margin: 0;
+  outline: none;
+  border: none;
+  background-color: none;
+}
+
+// Normal Button Styles
+.button {
+  height: 50px;
+  display: flex;
+  .button-outer-container {
+    border-radius: 0.5em;
+    padding: 0.025em;
+    display: flex;
+    border: 1px solid rgba(45, 117, 75, 0.63);
+    .button-inner-container {
+      border-radius: 0.4em;
+      padding: 0.1em;
+      display: flex;
+      border: 1px solid #51d689;
+    }
+    .button-core {
+      border-radius: 0.3em;
+      padding: 0em 1em;
+      color: #51d689;
+      font-weight: bold;
+      background: #2d754b;
+      background: linear-gradient(
+        148deg,
+        rgba(45, 117, 75, 0.63) 0%,
+        rgba(45, 117, 75, 0.28) 16%,
+        rgba(45, 117, 75, 0.56) 33%,
+        rgba(45, 117, 75, 0.3) 50%,
+        rgba(45, 117, 75, 0.54) 68%,
+        rgba(45, 117, 75, 0.26) 85%,
+        rgba(45, 117, 75, 0.56) 100%
+      );
+    }
+  }
+}
+
+// Warning Button Styles
+.warning-button {
+  height: 50px;
+  display: flex;
+  .warning-button-outer-container {
+    border-radius: 0.5em;
+    padding: 0.025em;
+    display: flex;
+    border: 1px solid rgba(117, 92, 45, 0.63);
+    .warning-button-inner-container {
+      border-radius: 0.4em;
+      padding: 0.1em;
+      display: flex;
+      border: 1px solid #d6d651;
+    }
+    .warning-button-core {
+      border-radius: 0.3em;
+      padding: 0em 1em;
+      color: #d6d651;
+      font-weight: bold;
+      background: rgb(117, 92, 45);
+      background: linear-gradient(
+        148deg,
+        rgba(117, 92, 45, 0.63) 0%,
+        rgba(117, 92, 45, 0.28) 16%,
+        rgba(117, 92, 45, 0.56) 33%,
+        rgba(117, 92, 45, 0.3) 50%,
+        rgba(117, 92, 45, 0.54) 68%,
+        rgba(117, 92, 45, 0.26) 85%,
+        rgba(117, 92, 45, 0.56) 100%
+      );
+    }
+  }
+}
